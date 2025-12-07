@@ -1,0 +1,1 @@
+A ideia inicial do projeto gira em volta da criação de um jogo, aqui vou documentar ideias de mecânicas, historia e processos que posso aplicar ao desenvolvimento desse projeto, a ideia é lançar inicialmente no Itch.io para ter o teste de o Aval da comunidade. Essa primeiras palavras eu registro aqui talvez como um marco do inicio desta ideia.
